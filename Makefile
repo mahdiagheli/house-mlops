@@ -20,18 +20,10 @@ clean:
 	rm -rf .pytest_cache .ruff_cache
 
 all: install check format clean
-projDir:
-	mkdir -p src/houseprice_mlops/pipelines
-	mkdir -p src/houseprice_mlops/evaluation
-	mkdir -p src/houseprice_mlops/monitoring
-	mkdir -p tests
-	mkdir -p .github/workflows
-	touch src/houseprice_mlops/__init__.py
-	touch src/houseprice_mlops/pipelines/__init__.py
-	touch src/houseprice_mlops/pipelines/train.py
-	touch src/houseprice_mlops/evaluation/__init__.py
-	touch src/houseprice_mlops/evaluation/quality_gate.py
-	touch src/houseprice_mlops/monitoring/__init__.py
-	touch src/houseprice_mlops/monitoring/metrics.py
-	touch src/houseprice_mlops/api.py
-	touch .github/workflows/pipeline.yml
+help:
+	@echo "house mlops     command"
+	@echo "install         install pakeges"
+	@echo "test            testing by pytest"
+	@echo "lint            cheching qyuility of codes"
+	@echo "format           format"
+	@echo "clean            cleaning cash"
